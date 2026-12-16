@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14",
+  "fetched": "2026-12-16",
   "repos": {
     "2akouwu/reverify": {
       "archived": false,
@@ -17,7 +17,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1364
+      "stars": 1366
     },
     "Ansub/tv-detox": {
       "archived": false,
@@ -34,13 +34,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2501
+      "stars": 2506
     },
     "AsahiLinux/m1n1": {
       "archived": false,
       "commits": 2833,
       "created": "2021-01-14",
-      "forks": 414,
+      "forks": 415,
       "health": 7,
       "pushed": "2026-12-05",
       "signals": [
@@ -68,15 +68,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1235
+      "stars": 1240
     },
     "Droid-Deck/DroidDeck": {
       "archived": false,
-      "commits": 3276,
+      "commits": 3316,
       "created": "2026-09-24",
-      "forks": 1276,
+      "forks": 1281,
       "health": 2,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -85,7 +85,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 24820
+      "stars": 24920
     },
     "EstebanPdN/zelda-alttp-3ds": {
       "archived": false,
@@ -103,7 +103,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 824
+      "stars": 826
     },
     "EstebanPdN/zelda-tmc-3ds": {
       "archived": false,
@@ -121,13 +121,13 @@
         "+11 days",
         "+issues"
       ],
-      "stars": 866
+      "stars": 868
     },
     "Gathin23/cleanyourtv": {
       "archived": false,
       "commits": 8043,
       "created": "2026-10-17",
-      "forks": 8606,
+      "forks": 8625,
       "health": 5,
       "pushed": "2026-12-14",
       "signals": [
@@ -139,13 +139,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 64795
+      "stars": 65003
     },
     "HarbourMasters/Shipwright": {
       "archived": false,
       "commits": 4390,
       "created": "2022-03-22",
-      "forks": 1058,
+      "forks": 1059,
       "health": 7,
       "pushed": "2026-12-13",
       "signals": [
@@ -157,13 +157,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 6253
+      "stars": 6256
     },
     "HayatoG/iss_pc": {
       "archived": false,
       "commits": 803,
       "created": "2026-10-13",
-      "forks": 98,
+      "forks": 99,
       "health": 6,
       "pushed": "2026-12-12",
       "signals": [
@@ -174,7 +174,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1347
+      "stars": 1348
     },
     "HayatoG/tlg_pc": {
       "archived": false,
@@ -191,33 +191,33 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 632
+      "stars": 630
     },
     "Hypfer/Valetudo": {
       "archived": false,
-      "commits": 2623,
+      "commits": 2628,
       "created": "2018-07-12",
       "forks": 551,
       "health": 7,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
         "+settled repo",
-        "+53 days",
+        "+52 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 10141
+      "stars": 10144
     },
     "IPedrax/BIMCraft": {
       "archived": false,
-      "commits": 3582,
+      "commits": 3641,
       "created": "2026-10-15",
-      "forks": 251,
+      "forks": 253,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -225,13 +225,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1418
+      "stars": 1431
     },
     "JJTech0130/pypush": {
       "archived": false,
       "commits": 160,
       "created": "2023-04-05",
-      "forks": 407,
+      "forks": 405,
       "health": 8,
       "pushed": "2026-03-15",
       "signals": [
@@ -244,7 +244,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 3802
+      "stars": 3803
     },
     "K0NL/B2recomp": {
       "archived": false,
@@ -260,7 +260,7 @@
         "+8 days",
         "+issues"
       ],
-      "stars": 675
+      "stars": 677
     },
     "LING71671/open-reverselab": {
       "archived": false,
@@ -284,7 +284,7 @@
       "archived": false,
       "commits": 64,
       "created": "2025-03-23",
-      "forks": 1358,
+      "forks": 1356,
       "health": 7,
       "pushed": "2026-10-10",
       "signals": [
@@ -296,7 +296,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 12265
+      "stars": 12272
     },
     "LuanRT/YouTube.js": {
       "archived": false,
@@ -314,15 +314,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5481
+      "stars": 5484
     },
     "Lucas-blip-png/dkb-pc-recomp": {
       "archived": false,
-      "commits": 2383,
+      "commits": 2384,
       "created": "2026-11-01",
       "forks": 98,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -331,13 +331,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1747
+      "stars": 1752
     },
     "MG1937/ASC": {
       "archived": false,
       "commits": 119,
       "created": "2026-06-09",
-      "forks": 402,
+      "forks": 403,
       "health": 8,
       "pushed": "2026-11-25",
       "signals": [
@@ -350,7 +350,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2748
+      "stars": 2750
     },
     "N64Recomp/N64Recomp": {
       "archived": false,
@@ -368,13 +368,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 8477
+      "stars": 8479
     },
     "NBlood/NBlood": {
       "archived": false,
       "commits": 14397,
       "created": "2019-02-12",
-      "forks": 119,
+      "forks": 120,
       "health": 6,
       "pushed": "2026-12-12",
       "signals": [
@@ -389,11 +389,11 @@
     },
     "NationalSecurityAgency/ghidra": {
       "archived": false,
-      "commits": 19456,
+      "commits": 19475,
       "created": "2019-03-01",
-      "forks": 11813,
+      "forks": 11833,
       "health": 8,
-      "pushed": "2026-12-11",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -404,15 +404,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 103054
+      "stars": 103139
     },
     "Noelo-Lab/kuna": {
       "archived": false,
-      "commits": 3508,
+      "commits": 3566,
       "created": "2026-06-07",
-      "forks": 110,
+      "forks": 112,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -421,15 +421,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1165
+      "stars": 1174
     },
     "OpenMW/openmw": {
       "archived": false,
-      "commits": 39851,
+      "commits": 39853,
       "created": "2009-08-23",
-      "forks": 1205,
+      "forks": 1207,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -438,13 +438,13 @@
         "+9 days",
         "+contributors"
       ],
-      "stars": 6837
+      "stars": 6840
     },
     "OpenRA/OpenRA": {
       "archived": false,
       "commits": 30958,
       "created": "2010-10-04",
-      "forks": 3146,
+      "forks": 3147,
       "health": 7,
       "pushed": "2026-11-22",
       "signals": [
@@ -456,44 +456,44 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 17973
+      "stars": 17975
     },
     "OpenRCT2/OpenRCT2": {
       "archived": false,
-      "commits": 30943,
+      "commits": 30945,
       "created": "2014-04-01",
-      "forks": 1993,
+      "forks": 1991,
       "health": 7,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
         "+settled repo",
-        "+22 days",
+        "+24 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 16686
+      "stars": 16687
     },
     "PCSX2/pcsx2": {
       "archived": false,
-      "commits": 23024,
+      "commits": 23029,
       "created": "2013-12-22",
-      "forks": 2561,
+      "forks": 2565,
       "health": 8,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
         "+settled repo",
-        "+19 days",
+        "+18 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 16273
+      "stars": 16280
     },
     "RPCS3/rpcs3": {
       "archived": false,
@@ -512,13 +512,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 20634
+      "stars": 20642
     },
     "ReFirmLabs/binwalk": {
       "archived": false,
       "commits": 1759,
       "created": "2013-11-15",
-      "forks": 1906,
+      "forks": 1907,
       "health": 7,
       "pushed": "2026-08-11",
       "signals": [
@@ -530,15 +530,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 14801
+      "stars": 14815
     },
     "RetroPortingToolKit/snesrecomp": {
       "archived": false,
-      "commits": 2197,
+      "commits": 2200,
       "created": "2026-03-16",
-      "forks": 79,
+      "forks": 81,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -552,9 +552,9 @@
       "archived": false,
       "commits": 331,
       "created": "2026-10-16",
-      "forks": 352,
+      "forks": 353,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -563,7 +563,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5959
+      "stars": 5978
     },
     "Shagg88/COGBox": {
       "archived": false,
@@ -585,20 +585,20 @@
     },
     "Simon3Sarkis/super-odyssey-pc-recomp": {
       "archived": false,
-      "commits": 770,
+      "commits": 773,
       "created": "2026-11-12",
-      "forks": 54,
+      "forks": 55,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
-        "+7 days",
+        "+8 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 912
+      "stars": 922
     },
     "SpeedBreakerProject/speedbreaker": {
       "archived": false,
@@ -615,25 +615,25 @@
         "+19 days",
         "+issues"
       ],
-      "stars": 763
+      "stars": 764
     },
     "SubmitGame/awesome-decomp-games": {
       "archived": false,
-      "commits": 91,
+      "commits": 92,
       "created": "2026-10-09",
       "forks": 191,
       "health": 2,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "-language",
         "+license",
         "+topics",
         "-new owner",
-        "+63 days",
+        "+64 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 3355
+      "stars": 3368
     },
     "TGP482/BLACK-XBERecomp": {
       "archived": false,
@@ -650,7 +650,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1059
+      "stars": 1063
     },
     "TeamGDB/Yakumo": {
       "archived": false,
@@ -668,7 +668,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 657
+      "stars": 656
     },
     "Th0rgal/open_oura": {
       "archived": false,
@@ -686,13 +686,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 825
+      "stars": 828
     },
     "VallierDev/uu-remote-linux": {
       "archived": false,
       "commits": 425,
       "created": "2026-10-14",
-      "forks": 384,
+      "forks": 385,
       "health": 6,
       "pushed": "2026-12-14",
       "signals": [
@@ -703,7 +703,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1080
+      "stars": 1089
     },
     "WerWolv/ImHex": {
       "archived": false,
@@ -722,15 +722,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 56320
+      "stars": 56341
     },
     "WhiskeySockets/Baileys": {
       "archived": false,
-      "commits": 3101,
+      "commits": 3186,
       "created": "2022-01-12",
-      "forks": 3608,
+      "forks": 3612,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+topics",
@@ -739,7 +739,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 11953
+      "stars": 11962
     },
     "YosysHQ/icestorm": {
       "archived": false,
@@ -757,7 +757,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1198
+      "stars": 1199
     },
     "Zelda64Recomp/Zelda64Recomp": {
       "archived": false,
@@ -775,13 +775,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 7818
+      "stars": 7821
     },
     "Zfinix/eleven": {
       "archived": false,
       "commits": 153,
       "created": "2026-10-13",
-      "forks": 158,
+      "forks": 159,
       "health": 7,
       "pushed": "2026-12-13",
       "signals": [
@@ -793,15 +793,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1079
+      "stars": 1084
     },
     "adriadam10/mkw-recomp": {
       "archived": false,
-      "commits": 1642,
+      "commits": 1662,
       "created": "2026-11-09",
-      "forks": 181,
+      "forks": 182,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -809,25 +809,25 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2213
+      "stars": 2226
     },
     "alexgaoth/awesome-reverse-engineered": {
       "archived": false,
-      "commits": 113,
+      "commits": 114,
       "created": "2026-10-11",
-      "forks": 290,
+      "forks": 291,
       "health": 7,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
-        "+60 days",
+        "+61 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 1867
+      "stars": 1882
     },
     "alufers/mitmproxy2swagger": {
       "archived": false,
@@ -845,7 +845,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 9758
+      "stars": 9761
     },
     "arcanite24/pinyon-shift": {
       "archived": false,
@@ -883,7 +883,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1888
+      "stars": 1886
     },
     "chris-ritsen/samsung-tv-root": {
       "archived": false,
@@ -901,15 +901,15 @@
         "+11 days",
         "+issues"
       ],
-      "stars": 656
+      "stars": 659
     },
     "commaai/opendbc": {
       "archived": false,
       "commits": 3133,
       "created": "2017-05-31",
-      "forks": 2503,
+      "forks": 2510,
       "health": 8,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -920,7 +920,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 3647
+      "stars": 3654
     },
     "cranebeaker/coop-anything": {
       "archived": false,
@@ -936,15 +936,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2323
+      "stars": 2325
     },
     "darlinghq/darling": {
       "archived": false,
-      "commits": 10684,
+      "commits": 10803,
       "created": "2012-12-09",
-      "forks": 595,
+      "forks": 598,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -953,13 +953,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 14028
+      "stars": 14035
     },
     "decompme/decomp.me": {
       "archived": false,
       "commits": 1645,
       "created": "2021-06-29",
-      "forks": 171,
+      "forks": 170,
       "health": 8,
       "pushed": "2026-12-12",
       "signals": [
@@ -972,13 +972,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 671
+      "stars": 670
     },
     "dnSpyEx/dnSpy": {
       "archived": false,
       "commits": 4683,
       "created": "2021-05-27",
-      "forks": 817,
+      "forks": 818,
       "health": 6,
       "pushed": "2026-12-12",
       "signals": [
@@ -992,7 +992,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 11654
+      "stars": 11661
     },
     "doldecomp/melee": {
       "archived": false,
@@ -1015,7 +1015,7 @@
       "archived": false,
       "commits": 46506,
       "created": "2013-07-22",
-      "forks": 3457,
+      "forks": 3462,
       "health": 5,
       "pushed": "2026-12-14",
       "signals": [
@@ -1027,7 +1027,7 @@
         "+25 days",
         "+contributors"
       ],
-      "stars": 15976
+      "stars": 15980
     },
     "duty1g/x64dbg-mcp-server": {
       "archived": false,
@@ -1046,7 +1046,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2990
+      "stars": 2993
     },
     "florinp93/hells-gate-recomp": {
       "archived": false,
@@ -1063,13 +1063,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1030
+      "stars": 1034
     },
     "freefrank/LostOdysseyRecomp": {
       "archived": false,
       "commits": 1516,
       "created": "2026-09-05",
-      "forks": 53,
+      "forks": 54,
       "health": 7,
       "pushed": "2026-11-25",
       "signals": [
@@ -1081,26 +1081,26 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1106
+      "stars": 1108
     },
     "frida/frida": {
       "archived": false,
-      "commits": 4938,
+      "commits": 4940,
       "created": "2013-04-12",
       "forks": 2421,
       "health": 8,
-      "pushed": "2026-12-12",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
         "+settled repo",
-        "+31 days",
+        "+32 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 23246
+      "stars": 23247
     },
     "hack-different/apple-knowledge": {
       "archived": false,
@@ -1119,13 +1119,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1449
+      "stars": 1452
     },
     "hedge-dev/UnleashedRecomp": {
       "archived": false,
       "commits": 636,
       "created": "2024-09-30",
-      "forks": 442,
+      "forks": 443,
       "health": 7,
       "pushed": "2026-11-28",
       "signals": [
@@ -1137,13 +1137,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5483
+      "stars": 5484
     },
     "humblemuzzu/dumbtv": {
       "archived": false,
       "commits": 517,
       "created": "2026-10-18",
-      "forks": 298,
+      "forks": 299,
       "health": 7,
       "pushed": "2026-12-12",
       "signals": [
@@ -1155,13 +1155,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2379
+      "stars": 2388
     },
     "iBotPeaches/Apktool": {
       "archived": false,
       "commits": 2383,
       "created": "2012-03-19",
-      "forks": 4303,
+      "forks": 4305,
       "health": 8,
       "pushed": "2026-12-14",
       "signals": [
@@ -1174,7 +1174,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 27599
+      "stars": 27607
     },
     "icsharpcode/ILSpy": {
       "archived": false,
@@ -1193,13 +1193,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 27333
+      "stars": 27340
     },
     "kalil0321/reverse-api-engineer": {
       "archived": false,
       "commits": 616,
       "created": "2025-12-23",
-      "forks": 561,
+      "forks": 564,
       "health": 7,
       "pushed": "2026-12-14",
       "signals": [
@@ -1211,7 +1211,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5575
+      "stars": 5606
     },
     "kuraeow/ultratears": {
       "archived": false,
@@ -1229,15 +1229,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1002
+      "stars": 1004
     },
     "l0ng-ai/openidea": {
       "archived": false,
-      "commits": 6565,
+      "commits": 6743,
       "created": "2026-10-21",
-      "forks": 1432,
+      "forks": 1451,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -1245,7 +1245,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 14716
+      "stars": 14925
     },
     "lesnolie/Tigris": {
       "archived": false,
@@ -1262,7 +1262,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 716
+      "stars": 717
     },
     "libimobiledevice/libimobiledevice": {
       "archived": false,
@@ -1280,13 +1280,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 8436
+      "stars": 8438
     },
     "librespot-org/librespot": {
       "archived": false,
       "commits": 2186,
       "created": "2017-11-15",
-      "forks": 995,
+      "forks": 996,
       "health": 7,
       "pushed": "2026-11-07",
       "signals": [
@@ -1302,11 +1302,11 @@
     },
     "ly05010419/MacNativeGames": {
       "archived": false,
-      "commits": 3076,
+      "commits": 3127,
       "created": "2026-10-17",
-      "forks": 1274,
+      "forks": 1277,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1315,7 +1315,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 8700
+      "stars": 8724
     },
     "mamcjr/BOTWRecompAndroid": {
       "archived": false,
@@ -1331,7 +1331,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1396
+      "stars": 1406
     },
     "man15h/tellyscope": {
       "archived": false,
@@ -1339,7 +1339,7 @@
       "created": "2026-10-22",
       "forks": 140,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1348,13 +1348,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2775
+      "stars": 2791
     },
     "mandiant/capa": {
       "archived": false,
       "commits": 6367,
       "created": "2020-06-16",
-      "forks": 822,
+      "forks": 828,
       "health": 8,
       "pushed": "2026-12-04",
       "signals": [
@@ -1367,7 +1367,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 6416
+      "stars": 6433
     },
     "mchughalex/skate3recomp": {
       "archived": false,
@@ -1383,13 +1383,13 @@
         "+settled repo",
         "+issues"
       ],
-      "stars": 1874
+      "stars": 1876
     },
     "merbanan/rtl_433": {
       "archived": false,
       "commits": 4198,
       "created": "2013-01-19",
-      "forks": 1638,
+      "forks": 1639,
       "health": 7,
       "pushed": "2026-12-13",
       "signals": [
@@ -1401,31 +1401,31 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 8021
+      "stars": 8024
     },
     "mitmproxy/mitmproxy": {
       "archived": false,
-      "commits": 11314,
+      "commits": 11318,
       "created": "2010-02-16",
-      "forks": 5106,
+      "forks": 5110,
       "health": 7,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
         "+settled repo",
-        "+34 days",
+        "+35 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 47637
+      "stars": 47676
     },
     "morluto/awesome-reverse-engineering": {
       "archived": false,
       "commits": 193,
       "created": "2026-10-09",
-      "forks": 560,
+      "forks": 563,
       "health": 6,
       "pushed": "2026-12-12",
       "signals": [
@@ -1436,15 +1436,15 @@
         "+24 days",
         "+contributors"
       ],
-      "stars": 2575
+      "stars": 2582
     },
     "morluto/rea": {
       "archived": false,
-      "commits": 14543,
+      "commits": 14758,
       "created": "2026-04-14",
-      "forks": 119896,
+      "forks": 120043,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -1454,7 +1454,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 499427
+      "stars": 500587
     },
     "mrexodia/ida-pro-mcp": {
       "archived": false,
@@ -1473,15 +1473,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 13757
+      "stars": 13760
     },
     "nathanialf/ico-pc": {
       "archived": false,
-      "commits": 12874,
+      "commits": 12878,
       "created": "2026-10-03",
       "forks": 28,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1490,26 +1490,26 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 645
+      "stars": 648
     },
     "o-gs/dji-firmware-tools": {
       "archived": false,
-      "commits": 1374,
+      "commits": 1381,
       "created": "2016-08-03",
       "forks": 548,
       "health": 8,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
         "+settled repo",
-        "+35 days",
+        "+36 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 2336
+      "stars": 2337
     },
     "omlahore/RemoveMacAI": {
       "archived": false,
@@ -1517,7 +1517,7 @@
       "created": "2026-09-29",
       "forks": 185,
       "health": 7,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1527,7 +1527,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 6578
+      "stars": 6619
     },
     "patjak/facetimehd": {
       "archived": false,
@@ -1545,15 +1545,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1518
+      "stars": 1519
     },
     "peiikai/LASRecomp": {
       "archived": false,
       "commits": 2184,
       "created": "2026-10-08",
-      "forks": 352,
+      "forks": 353,
       "health": 4,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1562,24 +1562,24 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2722
+      "stars": 2726
     },
     "pengchujin/aerial-tv": {
       "archived": false,
-      "commits": 1194,
+      "commits": 1217,
       "created": "2026-10-20",
-      "forks": 1285,
+      "forks": 1289,
       "health": 6,
-      "pushed": "2026-12-13",
+      "pushed": "2026-12-15",
       "signals": [
         "+en readme",
         "+license",
         "+old owner",
-        "+9 days",
+        "+8 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 14765
+      "stars": 14837
     },
     "piermark/omarchytv": {
       "archived": false,
@@ -1596,7 +1596,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 638
+      "stars": 640
     },
     "pixl27/ProjectReLink": {
       "archived": false,
@@ -1612,13 +1612,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 603
+      "stars": 601
     },
     "pret/pokeemerald": {
       "archived": false,
       "commits": 8139,
       "created": "2015-10-05",
-      "forks": 5135,
+      "forks": 5147,
       "health": 7,
       "pushed": "2026-12-07",
       "signals": [
@@ -1630,13 +1630,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 3757
+      "stars": 3762
     },
     "prototux/AARE": {
       "archived": false,
       "commits": 1408,
       "created": "2026-10-23",
-      "forks": 87,
+      "forks": 89,
       "health": 5,
       "pushed": "2026-12-13",
       "signals": [
@@ -1646,13 +1646,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 785
+      "stars": 788
     },
     "python-kasa/python-kasa": {
       "archived": false,
       "commits": 1222,
       "created": "2019-11-13",
-      "forks": 369,
+      "forks": 368,
       "health": 7,
       "pushed": "2026-12-13",
       "signals": [
@@ -1664,15 +1664,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1819
+      "stars": 1820
     },
     "radareorg/radare2": {
       "archived": false,
-      "commits": 40139,
+      "commits": 40183,
       "created": "2012-07-03",
       "forks": 3495,
       "health": 7,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1682,48 +1682,48 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 25637
+      "stars": 25643
     },
     "reacher-z/Awesome-REA": {
       "archived": false,
-      "commits": 1737,
+      "commits": 1741,
       "created": "2026-10-16",
-      "forks": 611,
+      "forks": 608,
       "health": 7,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
-        "+17 days",
+        "+18 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 4208
+      "stars": 4162
     },
     "reactos/reactos": {
       "archived": false,
-      "commits": 90133,
+      "commits": 90151,
       "created": "2017-10-03",
-      "forks": 2404,
+      "forks": 2405,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
         "+settled repo",
-        "+21 days",
+        "+19 days",
         "+contributors"
       ],
-      "stars": 18682
+      "stars": 18689
     },
     "rednblkx/HomeKey-ESP32": {
       "archived": false,
       "commits": 1129,
       "created": "2023-12-11",
-      "forks": 114,
+      "forks": 115,
       "health": 7,
       "pushed": "2026-11-09",
       "signals": [
@@ -1735,7 +1735,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1138
+      "stars": 1139
     },
     "rehan-remade/universal-modder": {
       "archived": false,
@@ -1743,7 +1743,7 @@
       "created": "2026-09-30",
       "forks": 1162,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1752,34 +1752,34 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 10188
+      "stars": 10196
     },
     "rizinorg/rizin": {
       "archived": false,
-      "commits": 31219,
+      "commits": 31223,
       "created": "2020-09-30",
-      "forks": 782,
+      "forks": 785,
       "health": 8,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
         "+settled repo",
-        "+8 days",
+        "+9 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 4312
+      "stars": 4322
     },
     "rorygallagher2024/glasshouse": {
       "archived": false,
-      "commits": 2241,
+      "commits": 2260,
       "created": "2026-09-07",
-      "forks": 195,
+      "forks": 200,
       "health": 7,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1789,13 +1789,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2673
+      "stars": 2708
     },
     "samba-team/samba": {
       "archived": false,
       "commits": 144070,
       "created": "2015-07-10",
-      "forks": 492,
+      "forks": 493,
       "health": 6,
       "pushed": "2026-12-14",
       "signals": [
@@ -1824,13 +1824,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 546
+      "stars": 548
     },
     "saulob/dragons-crown-pro-pc": {
       "archived": false,
       "commits": 332,
       "created": "2026-10-14",
-      "forks": 39,
+      "forks": 41,
       "health": 7,
       "pushed": "2026-12-12",
       "signals": [
@@ -1842,15 +1842,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 687
+      "stars": 689
     },
     "seedds/nxnative": {
       "archived": false,
-      "commits": 3898,
+      "commits": 3973,
       "created": "2026-10-13",
-      "forks": 3270,
+      "forks": 3272,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -1858,13 +1858,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 17712
+      "stars": 17749
     },
     "seemoo-lab/opendrop": {
       "archived": false,
       "commits": 65,
       "created": "2019-05-14",
-      "forks": 323,
+      "forks": 324,
       "health": 7,
       "pushed": "2026-08-17",
       "signals": [
@@ -1876,13 +1876,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 9996
+      "stars": 9999
     },
     "seemoo-lab/openhaystack": {
       "archived": false,
       "commits": 123,
       "created": "2021-02-22",
-      "forks": 722,
+      "forks": 723,
       "health": 8,
       "pushed": "2026-08-17",
       "signals": [
@@ -1895,26 +1895,26 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 14378
+      "stars": 14382
     },
     "shadps4-emu/shadPS4": {
       "archived": false,
-      "commits": 4710,
+      "commits": 4712,
       "created": "2022-10-24",
-      "forks": 2963,
+      "forks": 2960,
       "health": 8,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+topics",
         "+old owner",
         "+settled repo",
-        "+27 days",
+        "+28 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 34497
+      "stars": 34503
     },
     "shazamio/ShazamIO": {
       "archived": false,
@@ -1932,13 +1932,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1051
+      "stars": 1053
     },
     "shihabal3amri/DiPlay": {
       "archived": false,
       "commits": 1948,
       "created": "2026-09-24",
-      "forks": 1886,
+      "forks": 1890,
       "health": 5,
       "pushed": "2026-12-04",
       "signals": [
@@ -1948,13 +1948,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 14692
+      "stars": 14713
     },
     "simbasjungles/free-my-tv": {
       "archived": false,
       "commits": 1209,
       "created": "2026-10-19",
-      "forks": 1295,
+      "forks": 1301,
       "health": 5,
       "pushed": "2026-12-07",
       "signals": [
@@ -1964,13 +1964,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 7174
+      "stars": 7191
     },
     "skylot/jadx": {
       "archived": false,
-      "commits": 2807,
+      "commits": 2811,
       "created": "2013-03-18",
-      "forks": 6010,
+      "forks": 6011,
       "health": 8,
       "pushed": "2026-12-14",
       "signals": [
@@ -1979,11 +1979,11 @@
         "+topics",
         "+old owner",
         "+settled repo",
-        "+32 days",
+        "+31 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 52338
+      "stars": 52353
     },
     "snuri00/ps2-web-recomp": {
       "archived": false,
@@ -2000,7 +2000,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 1513
+      "stars": 1514
     },
     "solemnwarning/rehex": {
       "archived": false,
@@ -2018,14 +2018,14 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2493
+      "stars": 2494
     },
     "sp00nznet/pcrecomp": {
       "archived": false,
       "commits": 817,
       "created": "2026-02-27",
       "forks": 41,
-      "health": 6,
+      "health": 7,
       "pushed": "2026-12-13",
       "signals": [
         "+en/de",
@@ -2033,9 +2033,10 @@
         "+old owner",
         "+settled repo",
         "+11 days",
-        "+contributors"
+        "+contributors",
+        "+issues"
       ],
-      "stars": 212
+      "stars": 213
     },
     "starman-tech/Mousepods": {
       "archived": false,
@@ -2053,15 +2054,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 628
+      "stars": 630
     },
     "storytold/artcraft": {
       "archived": false,
       "commits": 88,
       "created": "2022-03-31",
-      "forks": 6649,
+      "forks": 6660,
       "health": 7,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2071,15 +2072,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 43701
+      "stars": 43769
     },
     "storytold/cadcraft": {
       "archived": false,
-      "commits": 4016,
+      "commits": 4048,
       "created": "2026-10-07",
-      "forks": 3693,
+      "forks": 3704,
       "health": 6,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2088,50 +2089,50 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 9017
+      "stars": 9041
     },
     "storytold/craft-anything": {
       "archived": false,
-      "commits": 2651,
+      "commits": 2656,
       "created": "2026-10-31",
-      "forks": 10394,
+      "forks": 10451,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
         "-fast stars",
+        "+9 days",
+        "+contributors",
+        "+issues"
+      ],
+      "stars": 53017
+    },
+    "storytold/craft-launcher": {
+      "archived": false,
+      "commits": 1498,
+      "created": "2026-10-09",
+      "forks": 1650,
+      "health": 6,
+      "pushed": "2026-12-15",
+      "signals": [
+        "+en/de",
+        "+license",
+        "+old owner",
         "+8 days",
         "+contributors",
         "+issues"
       ],
-      "stars": 52676
-    },
-    "storytold/craft-launcher": {
-      "archived": false,
-      "commits": 1479,
-      "created": "2026-10-09",
-      "forks": 1645,
-      "health": 6,
-      "pushed": "2026-12-14",
-      "signals": [
-        "+en/de",
-        "+license",
-        "+old owner",
-        "+7 days",
-        "+contributors",
-        "+issues"
-      ],
-      "stars": 6070
+      "stars": 6089
     },
     "storytold/deckcraft": {
       "archived": false,
-      "commits": 3223,
+      "commits": 3269,
       "created": "2026-10-07",
-      "forks": 2946,
+      "forks": 2953,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2139,15 +2140,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5179
+      "stars": 5186
     },
     "storytold/designcraft": {
       "archived": false,
-      "commits": 7276,
+      "commits": 7771,
       "created": "2026-10-01",
-      "forks": 3728,
+      "forks": 3734,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2155,15 +2156,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5574
+      "stars": 5584
     },
     "storytold/effectcraft": {
       "archived": false,
-      "commits": 6526,
+      "commits": 6535,
       "created": "2026-10-01",
-      "forks": 4850,
+      "forks": 4861,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2171,15 +2172,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 9854
+      "stars": 9886
     },
     "storytold/figcraft": {
       "archived": false,
-      "commits": 7155,
+      "commits": 7309,
       "created": "2026-10-09",
-      "forks": 2118,
+      "forks": 2123,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2187,15 +2188,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 6020
+      "stars": 6046
     },
     "storytold/filmcraft": {
       "archived": false,
-      "commits": 7567,
+      "commits": 7837,
       "created": "2026-09-30",
-      "forks": 7862,
+      "forks": 7885,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2203,15 +2204,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 19915
+      "stars": 19966
     },
     "storytold/gridcraft": {
       "archived": false,
-      "commits": 4754,
+      "commits": 4788,
       "created": "2026-10-07",
-      "forks": 3769,
+      "forks": 3776,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2219,15 +2220,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 8190
+      "stars": 8201
     },
     "storytold/lightcraft": {
       "archived": false,
-      "commits": 8400,
+      "commits": 8920,
       "created": "2026-09-30",
-      "forks": 6350,
+      "forks": 6361,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2235,15 +2236,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 16997
+      "stars": 17029
     },
     "storytold/pdfcraft": {
       "archived": false,
-      "commits": 9087,
+      "commits": 9595,
       "created": "2026-09-30",
-      "forks": 8055,
+      "forks": 8075,
       "health": 4,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2252,15 +2253,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 23259
+      "stars": 23404
     },
     "storytold/photocraft": {
       "archived": false,
-      "commits": 30233,
+      "commits": 30946,
       "created": "2026-09-30",
-      "forks": 14691,
+      "forks": 14714,
       "health": 4,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2269,15 +2270,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 84519
+      "stars": 84670
     },
     "storytold/soundcraft": {
       "archived": false,
-      "commits": 2239,
+      "commits": 2536,
       "created": "2026-10-07",
-      "forks": 2747,
+      "forks": 2755,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2285,15 +2286,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 4797
+      "stars": 4807
     },
     "storytold/texturecraft": {
       "archived": false,
       "commits": 2815,
       "created": "2026-10-14",
-      "forks": 372,
+      "forks": 373,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2301,15 +2302,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 898
+      "stars": 903
     },
     "storytold/vectorcraft": {
       "archived": false,
-      "commits": 31512,
+      "commits": 32090,
       "created": "2026-09-30",
-      "forks": 5857,
+      "forks": 5871,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2317,15 +2318,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 12546
+      "stars": 12573
     },
     "storytold/wordcraft": {
       "archived": false,
-      "commits": 6649,
+      "commits": 6925,
       "created": "2026-10-07",
-      "forks": 5347,
+      "forks": 5362,
       "health": 5,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2333,15 +2334,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 19317
+      "stars": 19358
     },
     "tangency-labs/solidcraft": {
       "archived": false,
-      "commits": 44389,
+      "commits": 46041,
       "created": "2026-10-07",
-      "forks": 3126,
+      "forks": 3157,
       "health": 2,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-16",
       "signals": [
         "+en/de",
         "+license",
@@ -2350,13 +2351,13 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 21556
+      "stars": 21751
     },
     "tulir/whatsmeow": {
       "archived": false,
       "commits": 1748,
       "created": "2021-10-06",
-      "forks": 1358,
+      "forks": 1364,
       "health": 7,
       "pushed": "2026-12-14",
       "signals": [
@@ -2368,7 +2369,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 8110
+      "stars": 8124
     },
     "udhaykumarbala/cleanyourtv-app": {
       "archived": false,
@@ -2384,13 +2385,13 @@
         "+old owner",
         "+issues"
       ],
-      "stars": 2813
+      "stars": 2825
     },
     "unbrowse-ai/unbrowse": {
       "archived": false,
       "commits": 139,
       "created": "2026-01-27",
-      "forks": 94,
+      "forks": 95,
       "health": 6,
       "pushed": "2026-12-12",
       "signals": [
@@ -2401,13 +2402,13 @@
         "+20 days",
         "+issues"
       ],
-      "stars": 978
+      "stars": 980
     },
     "valentderah/totk-pc-recomp": {
       "archived": false,
       "commits": 2106,
       "created": "2026-10-29",
-      "forks": 725,
+      "forks": 728,
       "health": 6,
       "pushed": "2026-12-14",
       "signals": [
@@ -2418,30 +2419,29 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 9134
+      "stars": 9175
     },
     "wine-mirror/wine": {
       "archived": false,
-      "commits": 187387,
+      "commits": 187431,
       "created": "2014-08-07",
-      "forks": 1561,
-      "health": 6,
-      "pushed": "2026-12-11",
+      "forks": 1564,
+      "health": 5,
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
         "+old owner",
         "+settled repo",
-        "+7 days",
         "+contributors"
       ],
-      "stars": 4327
+      "stars": 4328
     },
     "x64dbg/x64dbg": {
       "archived": false,
       "commits": 6472,
       "created": "2015-04-11",
-      "forks": 3002,
+      "forks": 3003,
       "health": 8,
       "pushed": "2026-12-06",
       "signals": [
@@ -2454,15 +2454,15 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 50593
+      "stars": 50603
     },
     "xemu-project/xemu": {
       "archived": false,
-      "commits": 128003,
+      "commits": 128005,
       "created": "2020-02-18",
-      "forks": 691,
+      "forks": 696,
       "health": 8,
-      "pushed": "2026-12-14",
+      "pushed": "2026-12-15",
       "signals": [
         "+en/de",
         "+license",
@@ -2473,7 +2473,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 4365
+      "stars": 4369
     },
     "xenia-canary/xenia-canary": {
       "archived": false,
@@ -2493,7 +2493,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 2887
+      "stars": 2888
     },
     "xenophobentx/takedawn": {
       "archived": false,
@@ -2527,7 +2527,7 @@
         "+contributors",
         "+issues"
       ],
-      "stars": 5831
+      "stars": 5832
     }
   }
 }
